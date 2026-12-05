@@ -21,3 +21,7 @@ A module teaching the basics of statistics to Quant lab students.
 - `references.html`: sources for the definitions, tests, real cases and practice problems
 
 To change the site, edit these files and push to `main`; GitHub Pages republishes automatically.
+
+## License
+
+These resources are shared under the following Creative Commons License: [CC BY-NC-SA 4.0](https://creativecommons.org/licenses/by-nc-sa/4.0/)
